@@ -48,7 +48,7 @@
 
 8、Mole Commen （共通包）
 
-![](http://pan.baidu.com/s/1kUOPVtP)
+![](http://thumbnail0.baidupcs.com/thumbnail/7b33c94856756e47e1f7443586645bbf?fid=470191775-250528-202788135073133&time=1469725200&rt=sh&sign=FDTAER-DCb740ccc5511e5e8fedcff06b081203-3PsLtRxUlK7zkGgUcyTAXWE%2B%2BTY%3D&expires=8h&chkv=0&chkbd=0&chkpc=&dp-logid=4871608648810386073&dp-callid=0&size=c710_u400&quality=100)
 
 模块依赖并不完全准确，仅是示意图。
 
