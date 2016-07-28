@@ -48,9 +48,7 @@
 
 8、Mole Commen （共通包）
 
-![](http://note.youdao.com/yws/public/redirect/share?id=9c8b226eb2872288ad64a750a75b330a&type=false)
-
-
+![](http://pan.baidu.com/s/1kUOPVtP)
 
 模块依赖并不完全准确，仅是示意图。
 
